@@ -1,0 +1,35 @@
+{
+  "name": "Orders API MCP Server",
+  "description": "MCP server for managing orders through the Orders API",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "get_orders",
+      "description": "Retrieve all orders from the system"
+    },
+    {
+      "name": "get_order_by_id", 
+      "description": "Get a specific order by its GUID ID"
+    },
+    {
+      "name": "create_order",
+      "description": "Create a new order with customer name, phone number, and total amount"
+    },
+    {
+      "name": "update_order",
+      "description": "Update an existing order"
+    },
+    {
+      "name": "delete_order",
+      "description": "Delete an order by its GUID ID"
+    }
+  ],
+  "requirements": [
+    "OrderAPI must be running on http://localhost:5114",
+    ".NET 9.0 SDK installed"
+  ],
+  "startup": {
+    "command": "dotnet run --project OrdersApiMCPServer",
+    "workingDirectory": "mcp-demos"
+  }
+}
